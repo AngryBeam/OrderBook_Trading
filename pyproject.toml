@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "orderbook-trading"
+version = "0.1.0"
+description = "Order-book driven trading research and execution scaffolding"
+requires-python = ">=3.12"
+dependencies = [
+  "hyperliquid-python-sdk>=0.23.0,<0.24.0",
+  "pytest>=9.0.0,<10.0.0",
+  "requests>=2.32.0,<3.0.0",
+  "websockets>=16.0,<17.0",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Order Book Project"
+  short_description: "Implement this repo's event-driven microstructure trading system in phase order"
+  default_prompt: "Use $orderbook-project when working in OrderBook_Trading. Treat docs/starter/blueprint.md as the primary spec, follow CLAUDE.md, keep exchange adapters separate from strategy logic, and build in the documented phase order from local book through replay."
